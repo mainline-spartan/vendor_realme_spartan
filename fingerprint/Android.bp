@@ -1,0 +1,10 @@
+// JIIOV fingerprint library from the stock RMX3371 vendor image.
+// Needs libQSEEComAPI and libion (device/realme/rmx3371_mainline/fingerprint).
+cc_prebuilt_library_shared {
+    name: "anc.hal",
+    srcs: ["anc.hal.so"],
+    compile_multilib: "64",
+    check_elf_files: false,
+    strip: { none: true },
+    vendor: true,
+}
